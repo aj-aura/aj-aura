@@ -23,10 +23,7 @@
 </p>
 
 <p dir="auto">
-   <a href="#" align="left"> <img src="https://github-readme-stats.vercel.app/api?username=aj-aura&show_icons=true&theme=vision-friendly-dark&card_width=200" alt="Amirreza Jafari" /></a>
-  <a href="#" align="center">
-    <img width="400" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aj-aura&layout=compact&hide_title=1&card_width=200&theme=vision-friendly-dark" alt="Amirreza Jafari" />
-  </a>
+  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=aj-aura&theme=dark&hide_border=true&card_width=845" alt="GitHub Streak" /></a>
 </p>
 
 <p align="left">
