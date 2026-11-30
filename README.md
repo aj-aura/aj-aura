@@ -7,6 +7,7 @@
   <img alt="javascript" src="https://img.shields.io/badge/-javascript-F7B93E?style=flat-square&logo=javascript&logoColor=white" />
   <img alt="jquery" src="https://img.shields.io/badge/-jquery-F7B93E?style=flat-square&logo=jquery&logoColor=white" />
   <img alt="php" src="https://img.shields.io/badge/-php-4f5b93?style=flat-square&logo=php&logoColor=fff" /> 
+  <img alt="Golang" src="https://img.shields.io/badge/-php-4f5b93?style=flat-square&logo=php&logoColor=fff" /> 
   <img alt="Laravel" src="https://img.shields.io/badge/-laravel-F05032?style=flat-square&logo=laravel&logoColor=white" /> 
   <img alt="Livewire" src="https://img.shields.io/badge/-livewire-ffc1db?style=flat-square&logo=livewire&logoColor=fb70a9" /> 
   <img alt="Webpack" src="https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=white" /> 
